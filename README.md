@@ -2,6 +2,7 @@
 
 강태민 RPG 캐릭터로 하는 브롤스타즈 스타일 대전 게임.
 
-플레이: https://gongbujio-creator.github.io/taemin-brawl/
+플레이 링크(항상 최신 버전): https://gongbujio-creator.github.io/taemin-brawl/
 
-- 최신 버전 파일: 강태민_브롤_2.1.1.html (index.html이 자동으로 최신 버전으로 이동)
+- `index.html`은 저장소에 있는 `강태민_브롤_x.y.z.html` 중 가장 높은 버전으로 자동 이동해요.
+- 새 버전은 파일 이름 그대로 올리기만 하면 돼요. (`latest.txt`는 GitHub API가 막힐 때 쓰는 예비용)
